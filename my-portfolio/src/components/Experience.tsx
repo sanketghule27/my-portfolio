@@ -3,37 +3,38 @@ import {
   FaBriefcase,
   FaCalendar,
   FaMapMarkerAlt,
+  FaCheckCircle,
+  FaServer,
+  FaCodeBranch,
 } from "react-icons/fa";
 
 export default function Experience() {
   const experiences = [
     {
       company: "Logical Hunt Technology LLP",
-      position: "Full Stack Developer",
+      position: "Full Stack .NET Developer",
       period: "08/2024 - Present",
       location: "Wakad, Pune, India",
+      summary: "Spearheaded the development of 30+ production REST APIs and scalable enterprise UI modules for workforce management, timesheets, and energy analytics.",
       description: [
-        "Developed enterprise web applications using React.js and Angular.",
-        "Designed reusable UI components to improve development productivity.",
-        "Developed RESTful APIs using ASP.NET Core Web API.",
-        "Implemented business logic following Clean Architecture principles.",
-        "Designed relational database schemas based on business requirements.",
-        "Developed complex SQL Server stored procedures for business operations.",
-        "Optimized SQL queries to improve application performance.",
-        "Performed IIS deployment for staging and production environments."
+        "Architected and implemented 30+ secure RESTful APIs using ASP.NET Core Web API, featuring JWT authentication, role-based authorization, and Clean Architecture.",
+        "Built responsive, interactive web application interfaces in React.js & Angular, including Timesheet Entry, Add Task Popup, Initiative Task Hours, and Leave Table modules.",
+        "Designed and maintained complex SQL Server database schemas, writing optimized stored procedures, triggers, functions, and views for high-performance data processing.",
+        "Engineered business logic following SOLID principles and Repository Pattern to maintain code testability and clean domain separation.",
+        "Managed application staging & production deployments on IIS Web Servers with automated build configurations and Postman API validation.",
+        "Collaborated with cross-functional teams using Git version control and GitHub workflow practices for continuous feature integration."
       ],
       technologies: [
+        "30+ REST APIs",
         "ASP.NET Core Web API",
-        "C#",
+        "C# / .NET 8",
         "React.js",
-        "Angular",
-        "JavaScript",
         "TypeScript",
+        "Angular",
         "SQL Server",
         "MySQL",
-        "REST API",
-        "IIS",
-        "Git"
+        "IIS Server",
+        "Git / GitHub"
       ]
     }
   ];
@@ -41,34 +42,71 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="section-padding bg-gradient-to-b from-transparent to-slate-900/50"
+      className="section-padding relative overflow-hidden bg-gradient-to-b from-[#060d1a] via-[#081224] to-[#050b18]"
     >
-      <div className="container-max">
+      {/* Glow Effects */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-1/2 left-0 w-96 h-96 bg-blue-600/10 blur-[150px] rounded-full" />
+        <div className="absolute bottom-10 right-0 w-96 h-96 bg-cyan-500/10 blur-[150px] rounded-full" />
+      </div>
+
+      <div className="container-max relative z-10">
+
         {/* Section Heading */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Professional <span className="gradient-text">Experience</span>
+          <p className="uppercase tracking-[5px] text-cyan-400 text-sm font-semibold mb-2">
+            Career Journey
+          </p>
+
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">
+            Professional <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-sky-300 bg-clip-text text-transparent">Experience</span>
           </h2>
 
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-600 mx-auto rounded-full"></div>
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto mt-4 rounded-full"></div>
 
-          <p className="mt-6 text-gray-400 max-w-3xl mx-auto">
-            Full Stack .NET Developer with experience building enterprise web
-            applications using ASP.NET Core Web API, React.js, Angular, SQL
-            Server, and MySQL.
+          <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-base md:text-lg leading-relaxed">
+            Full Stack .NET Developer with a track record of implementing over <span className="text-cyan-400 font-semibold">30+ REST APIs</span> and enterprise web modules across React, Angular, and ASP.NET Core environments.
           </p>
         </motion.div>
 
-        {/* Timeline */}
+        {/* Highlight Callout Banner */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="mb-14 p-6 rounded-2xl border border-cyan-500/30 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-transparent backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6"
+        >
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-2xl flex-shrink-0">
+              <FaServer />
+            </div>
+            <div>
+              <h4 className="text-xl font-bold text-white">
+                30+ Production REST APIs Successfully Implemented
+              </h4>
+              <p className="text-sm text-gray-300 mt-1">
+                Built backend services, business logic, stored procedures & IIS deployment workflows.
+              </p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <span className="px-4 py-2 rounded-full bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 text-sm font-semibold whitespace-nowrap">
+              Production Verified
+            </span>
+          </div>
+        </motion.div>
+
+        {/* Timeline Container */}
         <div className="relative">
-          {/* Line */}
-          <div className="hidden md:block absolute left-1/2 top-0 h-full w-1 bg-gradient-to-b from-blue-500 to-purple-600 -translate-x-1/2 rounded-full"></div>
+          {/* Vertical Guide Line */}
+          <div className="hidden md:block absolute left-1/2 top-0 h-full w-1 bg-gradient-to-b from-cyan-500 via-blue-500 to-purple-600 -translate-x-1/2 rounded-full"></div>
 
           {experiences.map((exp, index) => (
             <motion.div
@@ -77,83 +115,89 @@ export default function Experience() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="grid md:grid-cols-2 gap-10 items-center"
+              className="grid md:grid-cols-12 gap-8 items-start relative mb-12"
             >
-              {/* Experience Card */}
-              <div>
-                <div className="bg-glass rounded-2xl border border-blue-500/20 p-8 hover:border-blue-500/40 transition-all duration-300 shadow-lg">
-                  {/* Header */}
-                  <div className="flex gap-4 mb-6">
-                    <div className="w-14 h-14 rounded-full bg-blue-500/20 flex items-center justify-center text-blue-400 text-2xl">
-                      <FaBriefcase />
+              {/* Left / Main Experience Card */}
+              <div className="md:col-span-12">
+                <div className="bg-slate-900/90 border border-slate-800 rounded-3xl p-7 md:p-10 hover:border-cyan-500/40 transition-all duration-300 shadow-2xl backdrop-blur-xl">
+
+                  {/* Header Row */}
+                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div className="flex items-center gap-4">
+                      <div className="w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-2xl flex-shrink-0">
+                        <FaBriefcase />
+                      </div>
+                      <div>
+                        <h3 className="text-2xl md:text-3xl font-bold text-white">
+                          {exp.position}
+                        </h3>
+                        <p className="text-lg text-cyan-400 font-semibold">
+                          {exp.company}
+                        </p>
+                      </div>
                     </div>
 
-                    <div>
-                      <h3 className="text-2xl font-bold text-blue-400">
-                        {exp.position}
-                      </h3>
-
-                      <p className="text-lg text-purple-400 font-semibold">
-                        {exp.company}
-                      </p>
+                    <div className="flex flex-wrap gap-4 text-sm text-gray-300">
+                      <div className="flex items-center gap-2 bg-slate-800/80 px-4 py-2 rounded-xl border border-slate-700">
+                        <FaCalendar className="text-cyan-400" />
+                        <span>{exp.period}</span>
+                      </div>
+                      <div className="flex items-center gap-2 bg-slate-800/80 px-4 py-2 rounded-xl border border-slate-700">
+                        <FaMapMarkerAlt className="text-cyan-400" />
+                        <span>{exp.location}</span>
+                      </div>
                     </div>
                   </div>
 
-                  {/* Info */}
-                  <div className="space-y-2 mb-6 text-gray-400">
-                    <div className="flex items-center gap-2">
-                      <FaCalendar className="text-blue-400" />
-                      {exp.period}
-                    </div>
+                  {/* Responsibilities List */}
+                  <div className="mt-8">
+                    <h4 className="text-lg font-semibold text-white mb-4 flex items-center gap-2">
+                      <FaCodeBranch className="text-cyan-400" /> Key Contributions & Achievements
+                    </h4>
 
-                    <div className="flex items-center gap-2">
-                      <FaMapMarkerAlt className="text-blue-400" />
-                      {exp.location}
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {exp.description.map((item, i) => (
+                        <div
+                          key={i}
+                          className="flex gap-3 bg-slate-950/60 p-4 rounded-2xl border border-slate-800/80 hover:border-cyan-500/30 transition duration-300"
+                        >
+                          <FaCheckCircle className="text-cyan-400 mt-1 flex-shrink-0 text-sm" />
+                          <span className="text-slate-300 text-sm leading-relaxed">
+                            {item}
+                          </span>
+                        </div>
+                      ))}
                     </div>
                   </div>
 
-                  {/* Responsibilities */}
-                  <h4 className="text-lg font-semibold text-white mb-4">
-                    Responsibilities
-                  </h4>
+                  {/* Tech Stack Pills */}
+                  <div className="mt-8 pt-6 border-t border-slate-800">
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-slate-400 mb-3">
+                      Technologies & Tools Utilized
+                    </h4>
 
-                  <ul className="space-y-3 mb-8">
-                    {exp.description.map((item, i) => (
-                      <li
-                        key={i}
-                        className="flex gap-3 text-gray-300 leading-relaxed"
-                      >
-                        <span className="text-blue-400 mt-1">✓</span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  {/* Technologies */}
-                  <h4 className="text-lg font-semibold text-white mb-4">
-                    Technologies Used
-                  </h4>
-
-                  <div className="flex flex-wrap gap-3">
-                    {exp.technologies.map((tech, i) => (
-                      <span
-                        key={i}
-                        className="px-4 py-2 rounded-full bg-blue-500/15 border border-blue-500/30 text-blue-300 text-sm font-medium hover:bg-blue-500/25 transition"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                    <div className="flex flex-wrap gap-2.5">
+                      {exp.technologies.map((tech, i) => (
+                        <span
+                          key={i}
+                          className={`px-4 py-1.5 rounded-full text-xs font-semibold border transition ${tech === "30+ REST APIs"
+                            ? "bg-cyan-500/20 border-cyan-400 text-cyan-300 shadow-sm"
+                            : "bg-slate-800/80 border-slate-700 text-slate-300 hover:border-cyan-400 hover:text-white"
+                            }`}
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
                   </div>
+
                 </div>
               </div>
 
-              {/* Timeline Dot */}
-              <div className="hidden md:flex justify-center">
-                <div className="w-8 h-8 rounded-full bg-blue-500 border-4 border-slate-900 shadow-[0_0_25px_rgba(59,130,246,0.6)]"></div>
-              </div>
             </motion.div>
           ))}
         </div>
+
       </div>
     </section>
   );

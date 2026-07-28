@@ -41,70 +41,65 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="relative bg-[#050B1A] py-28 overflow-hidden"
+      className="relative overflow-hidden bg-[#060d1a] py-20 md:py-28 px-6 md:px-12"
     >
       {/* Background */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-0 left-0 h-80 w-80 rounded-full bg-cyan-500/10 blur-[120px]" />
         <div className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-sky-500/10 blur-[120px]" />
       </div>
 
-      <div className="container-max relative z-10 px-6 lg:px-20">
-        {/* Heading */}
+      <div className="container-max relative z-10 flex flex-col gap-10 md:gap-14">
 
+        {/* Heading */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-20"
+          className="text-center"
         >
-          <p className="uppercase tracking-[6px] text-cyan-400 text-sm font-semibold">
-            EDUCATION
+          <p className="uppercase tracking-[5px] text-cyan-400 text-sm font-semibold mb-3">
+            ACADEMIC BACKGROUND
           </p>
 
-          <h2 className="mt-4 text-5xl md:text-6xl font-bold text-white">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">
             Academic{" "}
-            <span className="bg-gradient-to-r from-blue-500 via-cyan-400 to-sky-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-sky-300 bg-clip-text text-transparent">
               Journey
             </span>
           </h2>
 
-          <div className="mx-auto mt-6 h-1 w-24 rounded-full bg-gradient-to-r from-cyan-400 to-sky-500" />
+          <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-cyan-400 to-sky-500" />
 
-          <p className="mt-8 text-gray-400 max-w-3xl mx-auto leading-8">
-            My academic journey provided a strong foundation in software
-            engineering, programming, database management, and modern web
-            technologies.
+          <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-base md:text-lg leading-relaxed">
+            Strong academic foundation in computer applications, database management, and modern web application development.
           </p>
         </motion.div>
 
         {/* Achievement (Final Year Topper) */}
-
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mx-auto max-w-3xl mb-12"
+          className="mx-auto w-full max-w-3xl"
         >
-          <div className="rounded-2xl border border-cyan-500/20 bg-gradient-to-br from-[#07121f]/60 to-[#041022]/40 p-6 backdrop-blur-lg flex items-center gap-4">
-            <div className="h-12 w-12 flex items-center justify-center rounded-lg bg-cyan-500/15 text-cyan-300 text-xl">
+          <div className="rounded-2xl border border-cyan-500/30 bg-gradient-to-br from-cyan-500/10 to-slate-900/90 p-6 backdrop-blur-xl flex items-center gap-4 shadow-xl">
+            <div className="h-12 w-12 flex items-center justify-center rounded-xl bg-cyan-500/20 text-cyan-300 text-2xl flex-shrink-0">
               <FaAward />
             </div>
             <div>
-              <p className="text-sm text-gray-300">Achievement</p>
-              <h4 className="text-lg text-white font-semibold">Final Year Topper (MCA 2025)</h4>
-              <p className="text-gray-400 text-sm mt-1">Secured top position in final year examinations — CGPA 7.49</p>
+              <p className="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Academic Achievement</p>
+              <h4 className="text-lg text-white font-bold">Final Year Topper (MCA 2025)</h4>
+              <p className="text-gray-300 text-sm mt-0.5">Secured top position in final year examinations — CGPA 7.49</p>
             </div>
           </div>
         </motion.div>
 
         {/* Timeline */}
-
         <div className="relative">
-
-          <div className="absolute left-5 md:left-1/2 top-0 bottom-0 w-1 bg-cyan-500/20 -translate-x-1/2"></div>
+          <div className="absolute left-5 md:left-1/2 top-0 bottom-0 w-1 bg-cyan-500/20 -translate-x-1/2 rounded-full"></div>
 
           {education.map((item, index) => (
             <motion.div
@@ -114,7 +109,7 @@ export default function Education() {
               viewport={{ once: true }}
               transition={{
                 duration: 0.6,
-                delay: index * 0.2,
+                delay: index * 0.15,
               }}
               className={`relative mb-12 flex ${
                 index % 2 === 0
@@ -122,54 +117,46 @@ export default function Education() {
                   : "md:justify-end"
               }`}
             >
-              {/* Dot */}
+              {/* Timeline Dot */}
+              <div className="absolute left-5 md:left-1/2 top-8 h-4 w-4 rounded-full bg-cyan-400 border-4 border-[#060d1a] -translate-x-1/2 z-20 shadow-[0_0_12px_rgba(56,189,248,0.8)]"></div>
 
-              <div className="absolute left-5 md:left-1/2 top-10 h-5 w-5 rounded-full bg-cyan-400 border-4 border-[#050B1A] -translate-x-1/2 z-20"></div>
-
-              <div className="ml-16 md:ml-0 w-full md:w-[45%] rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-xl p-8 hover:border-cyan-400/40 transition duration-300">
-
-                <div className="flex items-center gap-4">
-
-                  <div className="h-14 w-14 rounded-xl bg-cyan-500/15 flex items-center justify-center text-cyan-400 text-xl">
+              <div className="ml-14 md:ml-0 w-full md:w-[46%] rounded-3xl border border-slate-800 bg-slate-900/80 backdrop-blur-xl p-7 hover:border-cyan-400/40 transition duration-300 shadow-xl">
+                <div className="flex items-start gap-4">
+                  <div className="h-12 w-12 rounded-xl bg-cyan-500/15 border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl flex-shrink-0">
                     <FaGraduationCap />
                   </div>
-
                   <div>
-                    <h3 className="text-xl font-semibold text-white">
+                    <h3 className="text-lg md:text-xl font-bold text-white leading-snug">
                       {item.degree}
                     </h3>
-
-                    <p className="text-cyan-400 mt-1">
+                    <p className="text-cyan-400 text-sm font-medium mt-1">
                       {item.institute}
                     </p>
                   </div>
-
                 </div>
 
-                <div className="mt-6 space-y-3 text-gray-300">
-
-                  <div className="flex items-center gap-3">
-                    <FaCalendarAlt className="text-cyan-400" />
+                <div className="mt-5 space-y-2.5 text-sm text-gray-300 pt-4 border-t border-slate-800">
+                  <div className="flex items-center gap-2.5">
+                    <FaCalendarAlt className="text-cyan-400 text-xs" />
                     <span>{item.duration}</span>
                   </div>
 
-                  <div className="flex items-center gap-3">
-                    <FaMapMarkerAlt className="text-cyan-400" />
+                  <div className="flex items-center gap-2.5">
+                    <FaMapMarkerAlt className="text-cyan-400 text-xs" />
                     <span>{item.location}</span>
                   </div>
 
-                  <div className="font-semibold text-white">
+                  <div className="inline-block mt-1 px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 font-semibold text-xs border border-cyan-500/30">
                     {item.percentage}
                   </div>
-
                 </div>
-
               </div>
             </motion.div>
           ))}
-
         </div>
+
       </div>
     </section>
   );
 }
+

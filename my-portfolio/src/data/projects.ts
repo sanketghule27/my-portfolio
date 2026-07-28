@@ -1,35 +1,36 @@
 export const projectsData = [
   {
     id: 1,
-    title: 'SLING (Singapore Liquefied Natural Gas)',
-    description: 'A comprehensive web-based SLING management system to monitor LNG operations, manage workflows, and implement secure REST APIs using ASP.NET Core.',
-    technologies: ['React.js', 'ASP.NET Core', 'SQL Server', 'REST APIs', 'Bootstrap'],
-    image: '/project1.png',
-    github: 'https://github.com',
-    live: '#',
+    title: 'SLNG (Singapore Liquefied Natural Gas)',
+    company: 'Logical Hunt Technology LLP',
+    category: 'Industrial Management System',
+    description: 'A web-based management platform built to monitor liquefied natural gas operations, track inventory workflows, and streamline operational reporting.',
+    metrics: 'Core Operational & REST API Backend',
+    features: [
+      'Built backend REST APIs in ASP.NET Core for real-time inventory monitoring and audit logs.',
+      'Created reusable React UI components with responsive layouts and state synchronization.',
+      'Executed SQL Server database optimizations and indexed table views.'
+    ],
+    technologies: ['React.js', 'ASP.NET Core Web API', 'C#', 'SQL Server', 'REST API', 'Bootstrap'],
     period: '08/2025 - Present',
-    location: 'Wakad, Pune'
+    location: 'Pune, India'
   },
   {
     id: 2,
-    title: 'AIQBT (Asia IoT Carbon Buildings Transition)',
-    description: 'A responsive UI-centric project developed using React with reusable components. Implemented business logic in ASP.NET Core for core application modules.',
-    technologies: ['React.js', 'ASP.NET Core Web API', 'SQL Server', 'Responsive Design'],
-    image: '/project2.png',
-    github: 'https://github.com',
-    live: '#',
+    title: 'ALCBT (Asia Low Carbon Buildings Transition)',
+    company: 'Logical Hunt Technology LLP',
+    category: 'Sustainability & Analytics Platform',
+    description: 'Enterprise sustainability platform designed to track energy metrics, carbon emissions, and compliance records across building infrastructures.',
+    metrics: 'Responsive UI & Service Layer',
+    features: [
+      'Architected modular React frontend views with complex table filters and charts.',
+      'Developed core ASP.NET Core service endpoints and MySQL database integrations.',
+      'Implemented Clean Architecture and Repository Pattern for maintainability.'
+    ],
+    technologies: ['React.js', 'ASP.NET Core', 'C#', 'MySQL', 'REST API', 'Tailwind CSS'],
     period: '01/2025 - 08/2025',
-    location: 'Wakad, Pune'
-  },
-  {
-    id: 3,
-    title: 'Portfolio Website',
-    description: 'Modern, responsive portfolio website showcasing projects and skills with smooth animations and professional design using React and Tailwind CSS.',
-    technologies: ['React.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vite'],
-    image: '/project3.png',
-    github: 'https://github.com/sanketghule27/portfolio',
-    live: '#',
-    period: 'Personal Project',
-    location: 'Remote'
+    location: 'Pune, India'
   }
 ]
+
+

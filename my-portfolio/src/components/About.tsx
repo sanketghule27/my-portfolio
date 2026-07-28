@@ -4,187 +4,172 @@ import {
   FaDatabase,
   FaServer,
   FaCheckCircle,
+  FaCogs,
+  FaCloudUploadAlt,
 } from "react-icons/fa";
 
 const expertise = [
   {
-    icon: <FaLaptopCode />,
-    title: "Frontend Development",
-    skills: "React.js, Angular, TypeScript, HTML5, CSS3",
+    icon: <FaServer />,
+    title: "Backend & API Engineering",
+    skills: "ASP.NET Core Web API, C#, 30+ RESTful APIs, Clean Architecture, JWT Authentication, LINQ",
   },
   {
-    icon: <FaServer />,
-    title: "Backend Development",
-    skills: "C#, ASP.NET Core, REST APIs, Clean Architecture",
+    icon: <FaLaptopCode />,
+    title: "Modern Frontend Development",
+    skills: "React.js, TypeScript, Angular, Timesheet UI, Task Hours Management, Tailwind CSS",
   },
   {
     icon: <FaDatabase />,
-    title: "Database",
-    skills: "SQL Server, MySQL, Stored Procedures, Query Optimization",
+    title: "Database Engineering & Tuning",
+    skills: "SQL Server (T-SQL), MySQL, Stored Procedures, Views, Triggers, Query Optimization",
+  },
+  {
+    icon: <FaCloudUploadAlt />,
+    title: "Server & IIS Deployment",
+    skills: "IIS Web Hosting, Staging & Production Deployment, Postman API Testing, Git Version Control",
   },
 ];
 
 const achievements = [
-  "2+ Years of Professional Experience",
-  "Enterprise Web Application Development",
-  "REST API Design & Development",
-  "SQL Server Database Design",
-  "Complex Stored Procedure Development",
-  "IIS Deployment",
+  "Successfully Implemented 30+ Production REST APIs",
+  "Engineered 10+ Full Stack Enterprise Modules",
+  "2+ Years Professional Full Stack .NET Experience",
+  "Clean Architecture & Repository Pattern Principles",
+  "Complex SQL Server Stored Procedures & DB Optimization",
+  "IIS Production Web Server Deployment & Staging",
 ];
 
 export default function About() {
   return (
     <section
       id="about"
-      className="relative py-28 overflow-hidden"
+      className="relative section-padding overflow-hidden bg-[#060d1a]"
     >
-      {/* Background */}
-
-      <div className="absolute inset-0">
-        <div className="absolute left-0 top-40 w-80 h-80 rounded-full bg-blue-500/10 blur-[140px]" />
-        <div className="absolute right-0 bottom-20 w-80 h-80 rounded-full bg-violet-500/10 blur-[140px]" />
+      {/* Background Lighting */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute left-0 top-1/3 w-96 h-96 rounded-full bg-blue-500/10 blur-[150px]" />
+        <div className="absolute right-0 bottom-1/4 w-96 h-96 rounded-full bg-cyan-500/10 blur-[150px]" />
       </div>
 
-      <div className="container-max relative">
+      <div className="container-max relative z-10">
 
-        {/* Heading */}
-
+        {/* Section Heading */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: .6 }}
-          className="text-center mb-20"
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
         >
-          <p className="uppercase tracking-[4px] text-blue-400 mb-3">
+          <p className="uppercase tracking-[5px] text-cyan-400 text-sm font-semibold mb-2">
             Get To Know Me
           </p>
 
-          <h2 className="text-5xl font-bold">
-            About
-            <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-              {" "}Me
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">
+            About{" "}
+            <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-sky-300 bg-clip-text text-transparent">
+              Me
             </span>
           </h2>
+
+          <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-blue-500 to-cyan-400" />
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-20 items-center">
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
 
-          {/* Left */}
-
+          {/* Left Column - Biography */}
           <motion.div
-            initial={{ opacity: 0, x: -70 }}
+            initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: .7 }}
+            transition={{ duration: 0.7 }}
             viewport={{ once: true }}
+            className="lg:col-span-6 space-y-6"
           >
-
-            <h3 className="text-3xl font-bold leading-relaxed mb-8">
-              Full Stack .NET Developer building secure and scalable
-              enterprise applications.
+            <h3 className="text-2xl md:text-3xl font-bold leading-snug text-white">
+              Full Stack .NET Developer with a proven record of building over{" "}
+              <span className="text-cyan-400">30+ secure REST APIs</span> and enterprise web modules.
             </h3>
 
-            <p className="text-gray-400 leading-8 text-lg mb-6">
-              I'm <span className="text-white font-semibold">Sanket Santosh Ghule</span>,
-              a Full Stack .NET Developer with over <span className="text-blue-400 font-semibold">2 years of professional experience</span>
-              in designing and developing enterprise web applications using
-              ASP.NET Core, React.js, Angular, SQL Server and MySQL.
+            <p className="text-gray-300 leading-relaxed text-base md:text-lg">
+              I am <span className="text-white font-semibold">Sanket Santosh Ghule</span>, a Full Stack .NET Developer based in Pune, India, with over <span className="text-cyan-300 font-semibold">2+ years of hands-on professional experience</span> delivering robust enterprise software.
             </p>
 
-            <p className="text-gray-400 leading-8 text-lg mb-6">
-              My expertise includes developing secure REST APIs,
-              implementing business logic, designing relational databases,
-              optimizing SQL queries and stored procedures, and deploying
-              applications on IIS servers. I enjoy solving complex business
-              problems with clean, maintainable code.
+            <p className="text-gray-300 leading-relaxed text-base md:text-lg">
+              My technical expertise spans across designing <span className="text-white font-medium">30+ RESTful APIs using ASP.NET Core</span>, building dynamic React.js & Angular client applications (such as Timesheet, Task Logging, Leave Management, and SLNG systems), engineering complex SQL Server stored procedures, and deploying applications on IIS servers.
             </p>
 
-            {/* Achievement List */}
+            <p className="text-gray-300 leading-relaxed text-base md:text-lg">
+              I take pride in writing clean, scalable code following SOLID principles and Clean Architecture, ensuring every module delivers high performance, security, and exceptional user experience.
+            </p>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-10">
-
-              {achievements.map((item) => (
-
-                <div
-                  key={item}
-                  className="flex items-center gap-3"
-                >
-                  <FaCheckCircle className="text-blue-400" />
-
-                  <span className="text-gray-300">
-                    {item}
-                  </span>
-
-                </div>
-
-              ))}
-
+            {/* Achievement Checkbox Grid */}
+            <div className="pt-4">
+              <h4 className="text-lg font-semibold text-white mb-4 flex items-center gap-2">
+                <FaCogs className="text-cyan-400" /> Key Highlights & Deliverables
+              </h4>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                {achievements.map((item) => (
+                  <div
+                    key={item}
+                    className="flex items-start gap-3 bg-slate-900/60 border border-slate-800 p-3 rounded-xl hover:border-cyan-500/30 transition duration-300"
+                  >
+                    <FaCheckCircle className="text-cyan-400 mt-1 flex-shrink-0 text-sm" />
+                    <span className="text-slate-300 text-sm font-medium leading-snug">
+                      {item}
+                    </span>
+                  </div>
+                ))}
+              </div>
             </div>
 
           </motion.div>
 
-          {/* Right */}
-
+          {/* Right Column - Expertise Cards Grid */}
           <motion.div
-            initial={{ opacity: 0, x: 70 }}
+            initial={{ opacity: 0, x: 50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: .7 }}
-            className="space-y-6"
+            transition={{ duration: 0.7 }}
+            className="lg:col-span-6 space-y-5"
           >
-
             {expertise.map((item, index) => (
-
               <motion.div
                 key={item.title}
-                whileHover={{
-                  y: -8,
-                }}
-                className="rounded-2xl border border-slate-700 bg-slate-900/70 backdrop-blur-lg p-8"
+                whileHover={{ y: -4 }}
+                className="rounded-2xl border border-slate-800 bg-slate-900/80 backdrop-blur-xl p-6 hover:border-cyan-500/40 transition-all duration-300 shadow-lg"
               >
-
-                <div className="flex items-start gap-5">
-
-                  <div className="w-14 h-14 rounded-xl bg-blue-500/10 text-blue-400 text-2xl flex items-center justify-center">
-
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-400 text-xl flex items-center justify-center flex-shrink-0 border border-cyan-500/20">
                     {item.icon}
-
                   </div>
-
                   <div>
-
-                    <h4 className="text-2xl font-semibold mb-3">
+                    <h4 className="text-xl font-semibold text-white mb-2">
                       {item.title}
                     </h4>
-
-                    <p className="text-gray-400 leading-7">
+                    <p className="text-gray-400 text-sm leading-relaxed">
                       {item.skills}
                     </p>
-
                   </div>
-
                 </div>
-
               </motion.div>
-
             ))}
 
-            {/* Experience Card */}
-
+            {/* Experience & API Banner Card */}
             <motion.div
-              whileHover={{ scale: 1.02 }}
-              className="rounded-2xl p-8 bg-gradient-to-r from-blue-600 to-cyan-500"
+              whileHover={{ scale: 1.01 }}
+              className="rounded-2xl p-7 bg-gradient-to-r from-blue-600 via-cyan-600 to-sky-500 text-white shadow-xl flex items-center justify-between gap-4"
             >
-
-              <h2 className="text-5xl font-bold">
-                2+
-              </h2>
-
-              <p className="mt-2 text-lg">
-                Years of Professional Experience
-              </p>
-
+              <div>
+                <h3 className="text-3xl font-extrabold">30+ REST APIs</h3>
+                <p className="mt-1 text-sm font-medium text-cyan-100">
+                  Successfully Implemented & Deployed in Production
+                </p>
+              </div>
+              <div className="text-right border-l border-white/20 pl-6 hidden sm:block">
+                <span className="text-3xl font-extrabold">2+ Years</span>
+                <p className="text-xs text-cyan-100">Professional Exp</p>
+              </div>
             </motion.div>
 
           </motion.div>
@@ -193,4 +178,4 @@ export default function About() {
       </div>
     </section>
   );
-}
+}

@@ -1,125 +1,69 @@
 import { motion } from "framer-motion";
+import { FaCheckCircle, FaServer } from "react-icons/fa";
 
 const skillCategories = [
   {
-    title: "Languages",
-    color: "border-blue-500/30",
-    dot: "bg-blue-400",
-    text: "text-blue-400",
-    skills: [
-      "C#",
-      "JavaScript",
-      "TypeScript",
-      "SQL",
-    ],
-  },
-
-  {
-    title: "Backend / APIs",
+    title: "Backend & APIs",
     color: "border-cyan-500/30",
     dot: "bg-cyan-400",
     text: "text-cyan-400",
     skills: [
-      "ASP.NET Core",
-      ".NET Web API",
-      "REST APIs",
-      "Entity Framework Core",
+      "ASP.NET Core (30+ APIs)",
+      ".NET 8 Web API",
+      "C#",
+      "RESTful API Design",
       "JWT Authentication",
+      "Entity Framework Core",
       "Clean Architecture",
-      "Repository Pattern",
-      "LINQ",
+      "PR Reviews / Code Reviews",
     ],
   },
-
   {
-    title: "Frontend",
-    color: "border-violet-500/30",
-    dot: "bg-violet-400",
-    text: "text-violet-400",
+    title: "Frontend UI",
+    color: "border-blue-500/30",
+    dot: "bg-blue-400",
+    text: "text-blue-400",
     skills: [
       "React.js",
-      "TypeScript",
       "Angular",
-      "HTML5",
-      "CSS3",
+      "TypeScript",
+      "JavaScript",
+      "HTML5 / CSS3",
       "Tailwind CSS",
       "Bootstrap",
+      "Reusable UI Components",
     ],
   },
-
   {
-    title: "Databases",
-    color: "border-pink-500/30",
-    dot: "bg-pink-400",
-    text: "text-pink-400",
+    title: "Database Engineering",
+    color: "border-purple-500/30",
+    dot: "bg-purple-400",
+    text: "text-purple-400",
     skills: [
-      "SQL Server",
+      "SQL Server (T-SQL)",
       "MySQL",
       "Stored Procedures",
-      "Views",
-      "Functions",
-      "Triggers",
+      "Functions & Views",
       "Query Optimization",
+      "Database Schemas",
+      "Data Indexing",
     ],
   },
-
   {
-    title: "Tools",
-    color: "border-yellow-500/30",
-    dot: "bg-yellow-400",
-    text: "text-yellow-400",
+    title: "Tools & Languages",
+    color: "border-sky-500/30",
+    dot: "bg-sky-400",
+    text: "text-sky-400",
     skills: [
       "Visual Studio",
       "VS Code",
-      "Git",
-      "GitHub",
+      "SSMS",
       "Postman",
       "Swagger",
-      "IIS",
-      "Expo",
-    ],
-  },
-
-  {
-    title: "Cloud & DevOps",
-    color: "border-orange-500/30",
-    dot: "bg-orange-400",
-    text: "text-orange-400",
-    skills: [
-      "Docker",
-      "GitHub Actions",
-      "CI/CD",
-      "Azure Basics",
-    ],
-  },
-
-  {
-    title: "Architecture",
-    color: "border-indigo-500/30",
-    dot: "bg-indigo-400",
-    text: "text-indigo-400",
-    skills: [
-      "MVC",
-      "N-Tier",
-      "Repository Pattern",
-      "Dependency Injection",
-      "SOLID Principles",
-      "REST Architecture",
-    ],
-  },
-
-  {
-    title: "Others",
-    color: "border-emerald-500/30",
-    dot: "bg-emerald-400",
-    text: "text-emerald-400",
-    skills: [
-      "React Query",
-      "Redux Toolkit",
-      "Axios",
-      "React Hook Form",
-      "Zod",
-      "Ag Grid",
+      "Mantis",
+      "IIS Web Server",
+      "Git / GitHub Workflows",
+      "English, Marathi, Hindi",
     ],
   },
 ];
@@ -128,93 +72,83 @@ export default function Skills() {
   return (
     <section
       id="skills"
-      className="relative py-28 overflow-hidden bg-[#07111f]"
+      className="relative section-padding overflow-hidden bg-[#060d1a]"
     >
-      {/* Background Blur */}
-
-      <div className="absolute inset-0">
-
-        <div className="absolute top-20 left-20 h-72 w-72 rounded-full bg-blue-500/10 blur-[120px]" />
-
-        <div className="absolute bottom-10 right-10 h-72 w-72 rounded-full bg-cyan-500/10 blur-[120px]" />
-
+      {/* Background Glow */}
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute top-20 left-20 h-80 w-80 rounded-full bg-blue-500/10 blur-[130px]" />
+        <div className="absolute bottom-10 right-10 h-80 w-80 rounded-full bg-cyan-500/10 blur-[130px]" />
       </div>
 
-      <div className="container-max relative z-10 px-6 lg:px-20">
+      <div className="container-max relative z-10">
 
-        {/* Heading */}
-
+        {/* Section Heading */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: .6 }}
-          className="mb-20"
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
         >
-          <p className="uppercase tracking-[5px] text-sky-400 text-sm">
-            Technical Skills
+          <p className="uppercase tracking-[5px] text-cyan-400 text-sm font-semibold mb-2">
+            Technical Stack
           </p>
 
-          <h2 className="text-5xl font-bold mt-2">
-
-            Tech Stack &
-            <span className="text-transparent bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text">
-              {" "}Expertise
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">
+            Core Tech &{" "}
+            <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-sky-300 bg-clip-text text-transparent">
+              Expertise
             </span>
-
           </h2>
 
-          <div className="mt-5 h-1 w-20 bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full" />
+          <div className="mt-4 h-1 w-20 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto rounded-full" />
         </motion.div>
 
-        {/* Cards */}
-
+        {/* Skills Category Grid */}
         <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6">
 
           {skillCategories.map((category, index) => (
 
             <motion.div
               key={category.title}
-              initial={{ opacity: 0, y: 40 }}
+              initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{
-                duration: .5,
-                delay: index * .08,
+                duration: 0.5,
+                delay: index * 0.1,
               }}
               viewport={{ once: true }}
               whileHover={{
-                y: -8,
+                y: -6,
               }}
-              className={`rounded-2xl border ${category.color} bg-slate-900/70 backdrop-blur-xl p-6`}
+              className={`rounded-3xl border ${category.color} bg-slate-900/80 backdrop-blur-xl p-6 md:p-7 hover:border-cyan-400/50 transition-all duration-300 shadow-xl flex flex-col justify-between`}
             >
 
-              <div className="flex items-center gap-3 mb-5">
-
-                <div
-                  className={`w-3 h-3 rounded-full ${category.dot}`}
-                />
-
-                <h3
-                  className={`uppercase tracking-wider font-semibold ${category.text}`}
-                >
-                  {category.title}
-                </h3>
-
-              </div>
-
-              <div className="flex flex-wrap gap-3">
-
-                {category.skills.map((skill) => (
-
-                  <span
-                    key={skill}
-                    className="rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-sm text-slate-300 transition hover:border-cyan-400 hover:text-white"
+              <div>
+                <div className="flex items-center gap-3 mb-6 pb-3 border-b border-slate-800">
+                  <div
+                    className={`w-3 h-3 rounded-full ${category.dot} animate-pulse`}
+                  />
+                  <h3
+                    className={`uppercase tracking-wider font-bold text-sm ${category.text}`}
                   >
-                    {skill}
-                  </span>
+                    {category.title}
+                  </h3>
+                </div>
 
-                ))}
-
+                <div className="flex flex-wrap gap-2">
+                  {category.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${skill.includes("30+ APIs")
+                        ? "bg-cyan-500/20 border-cyan-400 text-cyan-300 font-semibold"
+                        : "border-slate-800 bg-slate-950/80 text-slate-300 hover:border-cyan-400 hover:text-white"
+                        }`}
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
               </div>
 
             </motion.div>
@@ -223,26 +157,35 @@ export default function Skills() {
 
         </div>
 
-        {/* Bottom */}
-
+        {/* Highlight Summary Banner */}
         <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ delay: .3 }}
-          className="mt-20 rounded-3xl border border-cyan-500/20 bg-gradient-to-r from-blue-600/20 to-cyan-600/20 p-10"
+          transition={{ delay: 0.2 }}
+          className="mt-16 rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-blue-900/30 via-slate-900/90 to-cyan-900/30 p-8 md:p-10 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-14"
         >
-          <h3 className="text-3xl font-bold mb-4">
-            Full Stack .NET Developer
-          </h3>
-
-          <p className="text-gray-300 leading-8 max-w-4xl">
-            Experienced in developing scalable enterprise web applications
-            using ASP.NET Core, React.js, Angular, SQL Server and REST APIs.
-            Strong understanding of Clean Architecture, Repository Pattern,
-            Authentication, Entity Framework Core, database optimization,
-            responsive UI development, Git workflows and deployment using IIS.
-          </p>
+          <div className="flex items-start gap-4">
+            <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-400 text-2xl flex items-center justify-center flex-shrink-0">
+              <FaServer />
+            </div>
+            <div >
+              <h3 className="text-2xl font-bold text-white mb-2 ">
+                Proven Backend & REST API Engineering
+              </h3>
+              <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl">
+                Hands-on experience delivering <strong className="text-cyan-300">30+ production REST APIs</strong> using ASP.NET Core Web API, integrated with React.js and Angular frontends. Proficient in Clean Architecture, SQL Server stored procedures, JWT authentication, and IIS server deployments.
+              </p>
+            </div>
+          </div>
+          <div className="flex-shrink-0">
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 font-semibold text-white text-sm shadow-lg shadow-cyan-500/20 hover:scale-105 transition duration-300"
+            >
+              <FaCheckCircle /> Let's Work Together
+            </a>
+          </div>
         </motion.div>
 
       </div>
