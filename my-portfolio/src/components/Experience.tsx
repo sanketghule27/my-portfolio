@@ -11,30 +11,38 @@ import {
 export default function Experience() {
   const experiences = [
     {
-      company: "Logical Hunt Technology LLP",
+      company: "LogicalHunt Technology LLP",
       position: "Full Stack .NET Developer",
       period: "08/2024 - Present",
-      location: "Wakad, Pune, India",
-      summary: "Spearheaded the development of 30+ production REST APIs and scalable enterprise UI modules for workforce management, timesheets, and energy analytics.",
+      location: "Pune, India",
+      summary: "Spearheaded the development of 35+ production RESTful APIs and scalable enterprise web applications across SLNG and ALCBT platforms.",
       description: [
-        "Architected and implemented 30+ secure RESTful APIs using ASP.NET Core Web API, featuring JWT authentication, role-based authorization, and Clean Architecture.",
-        "Built responsive, interactive web application interfaces in React.js & Angular, including Timesheet Entry, Add Task Popup, Initiative Task Hours, and Leave Table modules.",
-        "Designed and maintained complex SQL Server database schemas, writing optimized stored procedures, triggers, functions, and views for high-performance data processing.",
-        "Engineered business logic following SOLID principles and Repository Pattern to maintain code testability and clean domain separation.",
-        "Managed application staging & production deployments on IIS Web Servers with automated build configurations and Postman API validation.",
-        "Collaborated with cross-functional teams using Git version control and GitHub workflow practices for continuous feature integration."
+        "Developed and maintained 35+ RESTful APIs using ASP.NET Core Web API and Entity Framework Core, powering core business modules across 2+ production applications (SLNG, ALCBT).",
+        "Built enterprise web applications end-to-end using React.js and Angular, integrating frontend UI with backend APIs to ship production-ready features.",
+        "Designed and developed reusable UI component libraries, reducing new-screen development time and improving frontend consistency across projects.",
+        "Implemented business logic following Clean Architecture principles, delivering maintainable, testable, and scalable backend services.",
+        "Designed relational database schemas and authored complex SQL Server stored procedures, functions, and views to support core business operations.",
+        "Optimized SQL queries and indexing strategies, improving report generation and page-load performance on high-traffic modules.",
+        "Built automated email reminder jobs using Quartz.NET, with configurable business rules and audit-trail logging via Serilog.",
+        "Implemented AES-based encryption and decryption for sensitive data fields to strengthen data security and compliance.",
+        "Participated in code reviews (PR reviews) and Git-based branching workflows to maintain code quality and consistency across the team.",
+        "Performed unit testing after each module completion to ensure functional accuracy and code quality."
       ],
       technologies: [
-        "30+ REST APIs",
+        "35+ REST APIs",
         "ASP.NET Core Web API",
-        "C# / .NET 8",
+        "Entity Framework Core",
+        "C# / LINQ",
         "React.js",
-        "TypeScript",
         "Angular",
+        "TypeScript",
         "SQL Server",
         "MySQL",
+        "Quartz.NET",
+        "Serilog",
+        "AES Encryption",
         "IIS Server",
-        "Git / GitHub"
+        "Git Workflows"
       ]
     }
   ];
@@ -71,7 +79,7 @@ export default function Experience() {
           <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto mt-4 rounded-full"></div>
 
           <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-base md:text-lg leading-relaxed">
-            Full Stack .NET Developer with a track record of implementing over <span className="text-cyan-400 font-semibold">30+ REST APIs</span> and enterprise web modules across React, Angular, and ASP.NET Core environments.
+            Full Stack .NET Developer with a track record of implementing over <span className="text-cyan-400 font-semibold">35+ REST APIs</span> and enterprise web modules across React, Angular, and ASP.NET Core environments.
           </p>
         </motion.div>
 
@@ -81,7 +89,7 @@ export default function Experience() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-14 p-6 rounded-2xl border border-cyan-500/30 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-transparent backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6"
+          className="mb-12 md:mb-16 p-6 md:p-8 rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-cyan-500/10 via-blue-500/10 to-transparent backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl"
         >
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-2xl flex-shrink-0">
@@ -89,10 +97,10 @@ export default function Experience() {
             </div>
             <div>
               <h4 className="text-xl font-bold text-white">
-                30+ Production REST APIs Successfully Implemented
+                35+ Production REST APIs Successfully Implemented
               </h4>
               <p className="text-sm text-gray-300 mt-1">
-                Built backend services, business logic, stored procedures & IIS deployment workflows.
+                Built backend services, Quartz.NET jobs, stored procedures & IIS deployment workflows.
               </p>
             </div>
           </div>
@@ -104,7 +112,7 @@ export default function Experience() {
         </motion.div>
 
         {/* Timeline Container */}
-        <div className="relative">
+        <div className="relative mt-8 md:mt-12 pt-4 md:pt-6">
           {/* Vertical Guide Line */}
           <div className="hidden md:block absolute left-1/2 top-0 h-full w-1 bg-gradient-to-b from-cyan-500 via-blue-500 to-purple-600 -translate-x-1/2 rounded-full"></div>
 
@@ -115,7 +123,7 @@ export default function Experience() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="grid md:grid-cols-12 gap-8 items-start relative mb-12"
+              className="grid md:grid-cols-12 gap-8 items-start relative mb-16"
             >
               {/* Left / Main Experience Card */}
               <div className="md:col-span-12">
@@ -180,7 +188,7 @@ export default function Experience() {
                       {exp.technologies.map((tech, i) => (
                         <span
                           key={i}
-                          className={`px-4 py-1.5 rounded-full text-xs font-semibold border transition ${tech === "30+ REST APIs"
+                          className={`px-4 py-1.5 rounded-full text-xs font-semibold border transition ${tech.includes("REST APIs")
                             ? "bg-cyan-500/20 border-cyan-400 text-cyan-300 shadow-sm"
                             : "bg-slate-800/80 border-slate-700 text-slate-300 hover:border-cyan-400 hover:text-white"
                             }`}

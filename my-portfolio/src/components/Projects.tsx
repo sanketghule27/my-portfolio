@@ -1,57 +1,13 @@
 import { motion } from "framer-motion";
 import { FaBuilding, FaCheckCircle, FaCalendarAlt, FaCode } from "react-icons/fa";
+import { projectsData } from "../data/projects";
 
 export default function Projects() {
-  const projects = [
-    {
-      id: 1,
-      company: "LOGICAL HUNT TECHNOLOGY LLP",
-      title: "SLNG (Singapore Liquefied Natural Gas)",
-      subtitle: "LNG Operations & Terminal Workflow System",
-      period: "08/2025 - Present",
-      metricsBadge: "REST API & Inventory Backend",
-      description:
-        "A web-based industrial monitoring system built to manage LNG terminal operations, inventory movements, distribution logs, and operational reports.",
-      features: [
-        "Implemented secure ASP.NET Core REST APIs for operational inventory tracking.",
-        "Designed relational SQL Server database tables and data audit procedures.",
-        "Engineered reusable React UI components with responsive grid control."
-      ],
-      technologies: [
-        "React.js",
-        "ASP.NET Core Web API",
-        "C#",
-        "SQL Server",
-        "REST API",
-        "Bootstrap"
-      ],
-      color: "from-cyan-400 via-teal-400 to-emerald-400"
-    },
-    {
-      id: 2,
-      company: "LOGICAL HUNT TECHNOLOGY LLP",
-      title: "ALCBT (Asia Low Carbon Buildings Transition)",
-      subtitle: "Sustainability & Carbon Metrics Platform",
-      period: "01/2025 - 08/2025",
-      metricsBadge: "Core Service Layer & React UI",
-      description:
-        "Enterprise web application focused on monitoring energy usage metrics, building carbon emissions, and compliance reporting across Asian building projects.",
-      features: [
-        "Developed responsive React user interface components with dynamic filtering.",
-        "Built core ASP.NET Core Web APIs integrated with MySQL databases.",
-        "Applied Clean Architecture principles to enforce business logic encapsulation."
-      ],
-      technologies: [
-        "React.js",
-        "ASP.NET Core Web API",
-        "C#",
-        "MySQL",
-        "REST API",
-        "Tailwind CSS"
-      ],
-      color: "from-purple-500 via-indigo-400 to-cyan-400"
-    }
+  const cardColors = [
+    "from-cyan-400 via-teal-400 to-emerald-400",
+    "from-purple-500 via-indigo-400 to-cyan-400"
   ];
+
 
   return (
     <section id="projects" className="section-padding relative overflow-hidden bg-[#050b18]">
@@ -89,7 +45,7 @@ export default function Projects() {
         {/* Project Cards Grid */}
         <div className="grid lg:grid-cols-2 gap-8">
 
-          {projects.map((project, index) => (
+          {projectsData.map((project, index) => (
 
             <motion.div
               key={project.id}
@@ -104,7 +60,7 @@ export default function Projects() {
             >
               <div>
                 {/* Top Accent Gradient Line */}
-                <div className={`h-1.5 bg-gradient-to-r ${project.color}`}></div>
+                <div className={`h-1.5 bg-gradient-to-r ${cardColors[index % cardColors.length]}`}></div>
 
                 <div className="p-7 md:p-8">
 
@@ -123,7 +79,7 @@ export default function Projects() {
                   {/* Title & Badge */}
                   <div className="mb-4">
                     <span className="inline-block px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-500/30 text-cyan-300 text-xs font-semibold mb-2">
-                      {project.metricsBadge}
+                      {project.metrics}
                     </span>
 
                     <h3 className="text-2xl font-bold text-white leading-snug">
@@ -131,7 +87,7 @@ export default function Projects() {
                     </h3>
 
                     <p className="text-sm font-medium text-cyan-400 mt-1">
-                      {project.subtitle}
+                      {project.category}
                     </p>
                   </div>
 

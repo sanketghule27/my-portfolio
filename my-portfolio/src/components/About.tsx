@@ -12,32 +12,32 @@ const expertise = [
   {
     icon: <FaServer />,
     title: "Backend & API Engineering",
-    skills: "ASP.NET Core Web API, C#, 30+ RESTful APIs, Clean Architecture, JWT Authentication, LINQ",
+    skills: "ASP.NET Core Web API, C#, 35+ RESTful APIs, Entity Framework Core, Clean Architecture, Quartz.NET, Serilog",
   },
   {
     icon: <FaLaptopCode />,
     title: "Modern Frontend Development",
-    skills: "React.js, TypeScript, Angular, Timesheet UI, Task Hours Management, Tailwind CSS",
+    skills: "React.js, TypeScript, Angular, Reusable UI Libraries, Tailwind CSS, HTML5/CSS3",
   },
   {
     icon: <FaDatabase />,
     title: "Database Engineering & Tuning",
-    skills: "SQL Server (T-SQL), MySQL, Stored Procedures, Views, Triggers, Query Optimization",
+    skills: "SQL Server (T-SQL), MySQL, Stored Procedures, Views, Functions, Query Optimization & Indexing Strategies",
   },
   {
     icon: <FaCloudUploadAlt />,
-    title: "Server & IIS Deployment",
-    skills: "IIS Web Hosting, Staging & Production Deployment, Postman API Testing, Git Version Control",
+    title: "DevOps & Cloud Practices",
+    skills: "Docker, Kubernetes (Fundamentals), Azure DevOps & GitHub Actions CI/CD, IIS Web Server Hosting",
   },
 ];
 
 const achievements = [
-  "Successfully Implemented 30+ Production REST APIs",
-  "Engineered 10+ Full Stack Enterprise Modules",
+  "Successfully Implemented 35+ Production RESTful APIs",
+  "Automated Job Workflows with Quartz.NET & Serilog Logging",
+  "AES-based Data Field Encryption & Security Compliance",
   "2+ Years Professional Full Stack .NET Experience",
-  "Clean Architecture & Repository Pattern Principles",
-  "Complex SQL Server Stored Procedures & DB Optimization",
-  "IIS Production Web Server Deployment & Staging",
+  "Relational DB Schema Design & SQL Indexing Strategies",
+  "Docker Containerization & CI/CD Cloud Practices",
 ];
 
 export default function About() {
@@ -88,7 +88,7 @@ export default function About() {
           >
             <h3 className="text-2xl md:text-3xl font-bold leading-snug text-white">
               Full Stack .NET Developer with a proven record of building over{" "}
-              <span className="text-cyan-400">30+ secure REST APIs</span> and enterprise web modules.
+              <span className="text-cyan-400">35+ secure REST APIs</span> and enterprise web modules.
             </h3>
 
             <p className="text-gray-300 leading-relaxed text-base md:text-lg">
@@ -96,11 +96,11 @@ export default function About() {
             </p>
 
             <p className="text-gray-300 leading-relaxed text-base md:text-lg">
-              My technical expertise spans across designing <span className="text-white font-medium">30+ RESTful APIs using ASP.NET Core</span>, building dynamic React.js & Angular client applications (such as Timesheet, Task Logging, Leave Management, and SLNG systems), engineering complex SQL Server stored procedures, and deploying applications on IIS servers.
+              My technical expertise spans across architecting <span className="text-white font-medium">35+ RESTful APIs using ASP.NET Core & Entity Framework Core</span>, building dynamic React.js & Angular applications (such as SLNG LNG Management & ALCBT Carbon Transition systems), authoring optimized SQL Server stored procedures, and implementing automated Quartz.NET email jobs with Serilog logging.
             </p>
 
             <p className="text-gray-300 leading-relaxed text-base md:text-lg">
-              I take pride in writing clean, scalable code following SOLID principles and Clean Architecture, ensuring every module delivers high performance, security, and exceptional user experience.
+              I prioritize clean architecture principles, AES field encryption for security, and high performance. Currently, I am also expanding my skills in Docker, Kubernetes, and CI/CD deployment pipelines.
             </p>
 
             {/* Achievement Checkbox Grid */}
@@ -133,7 +133,7 @@ export default function About() {
             transition={{ duration: 0.7 }}
             className="lg:col-span-6 space-y-5"
           >
-            {expertise.map((item, index) => (
+            {expertise.map((item) => (
               <motion.div
                 key={item.title}
                 whileHover={{ y: -4 }}
@@ -158,10 +158,10 @@ export default function About() {
             {/* Experience & API Banner Card */}
             <motion.div
               whileHover={{ scale: 1.01 }}
-              className="rounded-2xl p-7 bg-gradient-to-r from-blue-600 via-cyan-600 to-sky-500 text-white shadow-xl flex items-center justify-between gap-4"
+              className="rounded-2xl p-7 bg-gradient-to-r from-blue-600 via-cyan-600 to-sky-500 text-white shadow-xl flex items-center justify-between gap-4 mt-8"
             >
               <div>
-                <h3 className="text-3xl font-extrabold">30+ REST APIs</h3>
+                <h3 className="text-3xl font-extrabold">35+ REST APIs</h3>
                 <p className="mt-1 text-sm font-medium text-cyan-100">
                   Successfully Implemented & Deployed in Production
                 </p>

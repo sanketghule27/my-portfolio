@@ -40,7 +40,7 @@ export default function Hero() {
           >
             <FaServer className="text-cyan-400 text-sm animate-pulse" />
             <span className="text-xs md:text-sm font-medium text-cyan-300">
-              Full Stack Developer • 30+ REST APIs Implemented
+              Full Stack Developer • 35+ RESTful APIs Implemented
             </span>
           </motion.div>
 
@@ -61,7 +61,7 @@ export default function Hero() {
               sequence={[
                 "Full Stack .NET Developer",
                 2000,
-                "30+ REST APIs Developer",
+                "35+ RESTful APIs Developer",
                 2000,
                 "ASP.NET Core Web API Expert",
                 2000,
@@ -69,28 +69,30 @@ export default function Hero() {
                 2000,
                 "SQL Server & Stored Procedures",
                 2000,
+                "Docker & DevOps Enthusiast",
+                2000,
               ]}
               repeat={Infinity}
             />
           </div>
 
           <p className="mt-6 text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">
-            Full Stack .NET Developer with <b className="text-cyan-300">2+ years of professional experience</b>. 
-            Successfully built <b className="text-white bg-cyan-500/20 px-2 py-0.5 rounded border border-cyan-500/30">30+ production REST APIs</b> and 10+ enterprise modules using 
-            <span className="text-white font-medium"> ASP.NET Core, React.js, Angular, SQL Server</span>, and IIS. 
-            Specialized in Clean Architecture, database optimization, and high-performance business applications.
+            Full Stack .NET Developer with <b className="text-cyan-300">2+ years of professional experience</b>.
+            Successfully built & maintained <b className="text-white bg-cyan-500/20 px-2 py-0.5 rounded border border-cyan-500/30">35+ production RESTful APIs</b> and enterprise applications using
+            <span className="text-white font-medium"> ASP.NET Core Web API, Entity Framework Core, React.js, Angular, SQL Server</span>, and IIS deployment.
           </p>
 
           {/* Tech Stack Tags */}
           <div className="flex flex-wrap gap-2.5 mt-8">
             {[
-              "30+ REST APIs",
+              "35+ REST APIs",
               "ASP.NET Core",
               "React.js",
               "Angular",
               "C#",
               "TypeScript",
               "SQL Server",
+              "Docker",
               "IIS Deployment",
             ].map((item) => (
               <span
@@ -128,18 +130,9 @@ export default function Hero() {
 
           {/* Social Icons */}
           <div className="flex items-center gap-4 mt-10">
-            <a
-              href="https://github.com/sanketghule27"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub Profile"
-              className="w-11 h-11 rounded-xl bg-slate-900/90 border border-slate-700 flex items-center justify-center text-gray-300 hover:border-cyan-400 hover:text-cyan-400 hover:scale-110 transition duration-300"
-            >
-              <FaGithub className="text-xl" />
-            </a>
 
             <a
-              href="https://linkedin.com/in/sanket-ghule"
+              href="https://linkedin.com/in/sanket-ghule-6437a8291"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn Profile"
@@ -203,7 +196,7 @@ export default function Hero() {
             </div>
             <div>
               <h3 className="text-2xl font-extrabold text-cyan-400 leading-tight">
-                30+
+                35+
               </h3>
               <p className="text-gray-300 text-xs font-medium">
                 REST APIs Built
@@ -249,7 +242,7 @@ export default function Hero() {
             className="absolute -bottom-4 left-6 bg-slate-900/95 border border-purple-500/30 rounded-2xl px-4 py-2.5 shadow-xl backdrop-blur-xl hidden md:flex items-center gap-2.5"
           >
             <span className="text-2xl font-extrabold text-purple-400">2+</span>
-            <span className="text-gray-300 text-xs font-medium leading-tight">Years Professional<br/>Experience</span>
+            <span className="text-gray-300 text-xs font-medium leading-tight">Years Professional<br />Experience</span>
           </motion.div>
 
         </motion.div>
@@ -257,4 +250,4 @@ export default function Hero() {
       </div>
     </section>
   );
-}
+}

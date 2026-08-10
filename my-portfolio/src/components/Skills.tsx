@@ -8,14 +8,16 @@ const skillCategories = [
     dot: "bg-cyan-400",
     text: "text-cyan-400",
     skills: [
-      "ASP.NET Core (30+ APIs)",
-      ".NET 8 Web API",
+      "ASP.NET Core (35+ APIs)",
+      "ASP.NET Web API",
       "C#",
-      "RESTful API Design",
-      "JWT Authentication",
       "Entity Framework Core",
+      "LINQ",
+      "RESTful API Design",
       "Clean Architecture",
-      "PR Reviews / Code Reviews",
+      "Quartz.NET Job Automation",
+      "Serilog Audit Trails",
+      "AES Field Encryption",
     ],
   },
   {
@@ -31,7 +33,7 @@ const skillCategories = [
       "HTML5 / CSS3",
       "Tailwind CSS",
       "Bootstrap",
-      "Reusable UI Components",
+      "Reusable UI Libraries",
     ],
   },
   {
@@ -42,28 +44,27 @@ const skillCategories = [
     skills: [
       "SQL Server (T-SQL)",
       "MySQL",
+      "Database Schema Design",
       "Stored Procedures",
       "Functions & Views",
       "Query Optimization",
-      "Database Schemas",
-      "Data Indexing",
+      "Indexing Strategies",
     ],
   },
   {
-    title: "Tools & Languages",
+    title: "DevOps, Cloud & Tools",
     color: "border-sky-500/30",
     dot: "bg-sky-400",
     text: "text-sky-400",
     skills: [
-      "Visual Studio",
-      "VS Code",
-      "SSMS",
-      "Postman",
-      "Swagger",
+      "Docker (Containerizing)",
+      "Kubernetes (Fundamentals)",
+      "CI/CD (Azure DevOps / GitHub)",
+      "IIS Web Server Hosting",
+      "Git Branching & PR Reviews",
+      "Visual Studio & VS Code",
+      "SSMS, Postman, Swagger",
       "Mantis",
-      "IIS Web Server",
-      "Git / GitHub Workflows",
-      "English, Marathi, Hindi",
     ],
   },
 ];
@@ -105,7 +106,7 @@ export default function Skills() {
         </motion.div>
 
         {/* Skills Category Grid */}
-        <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6">
+        <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-6 mb-12 md:mb-16">
 
           {skillCategories.map((category, index) => (
 
@@ -140,7 +141,7 @@ export default function Skills() {
                   {category.skills.map((skill) => (
                     <span
                       key={skill}
-                      className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${skill.includes("30+ APIs")
+                      className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${skill.includes("35+ APIs")
                         ? "bg-cyan-500/20 border-cyan-400 text-cyan-300 font-semibold"
                         : "border-slate-800 bg-slate-950/80 text-slate-300 hover:border-cyan-400 hover:text-white"
                         }`}
@@ -163,7 +164,7 @@ export default function Skills() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
-          className="mt-16 rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-blue-900/30 via-slate-900/90 to-cyan-900/30 p-8 md:p-10 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-14"
+          className="mt-8 md:mt-12 rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-blue-900/30 via-slate-900/90 to-cyan-900/30 p-8 md:p-10 backdrop-blur-xl flex flex-col md:flex-row items-center justify-between gap-14 shadow-xl"
         >
           <div className="flex items-start gap-4">
             <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-500/40 text-cyan-400 text-2xl flex items-center justify-center flex-shrink-0">
@@ -174,7 +175,7 @@ export default function Skills() {
                 Proven Backend & REST API Engineering
               </h3>
               <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl">
-                Hands-on experience delivering <strong className="text-cyan-300">30+ production REST APIs</strong> using ASP.NET Core Web API, integrated with React.js and Angular frontends. Proficient in Clean Architecture, SQL Server stored procedures, JWT authentication, and IIS server deployments.
+                Hands-on experience delivering <strong className="text-cyan-300">35+ production RESTful APIs</strong> using ASP.NET Core Web API & EF Core, integrated with React.js and Angular frontends. Proficient in Clean Architecture, Quartz.NET, AES encryption, SQL indexing, and Docker containerization.
               </p>
             </div>
           </div>

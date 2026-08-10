@@ -9,7 +9,7 @@ import {
 const education = [
   {
     degree: "Master of Computer Applications (MCA)",
-    institute: "A.P.C.O.E.R. (Akhil Bharatiya Maratha Shikshan Parishad's College of Engineering & Research)",
+    institute: "Anantrao Pawar College Of Engineering & Research (APCOER)",
     location: "Pune, Maharashtra",
     duration: "Aug 2023 - Jun 2025",
     percentage: "CGPA: 7.49",
@@ -41,7 +41,7 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="relative overflow-hidden bg-[#060d1a] py-20 md:py-28 px-6 md:px-12"
+      className="relative overflow-hidden bg-[#060d1a] pt-24 pb-32 md:pt-32 md:pb-44 px-6 md:px-12"
     >
       {/* Background */}
       <div className="absolute inset-0 pointer-events-none">
@@ -49,7 +49,7 @@ export default function Education() {
         <div className="absolute bottom-0 right-0 h-80 w-80 rounded-full bg-sky-500/10 blur-[120px]" />
       </div>
 
-      <div className="container-max relative z-10 flex flex-col gap-10 md:gap-14">
+      <div className="container-max relative z-10 flex flex-col gap-12 md:gap-16">
 
         {/* Heading */}
         <motion.div
@@ -83,7 +83,7 @@ export default function Education() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="mx-auto w-full max-w-3xl"
+          className="mx-auto w-full max-w-3xl mb-4"
         >
           <div className="rounded-2xl border border-cyan-500/30 bg-gradient-to-br from-cyan-500/10 to-slate-900/90 p-6 backdrop-blur-xl flex items-center gap-4 shadow-xl">
             <div className="h-12 w-12 flex items-center justify-center rounded-xl bg-cyan-500/20 text-cyan-300 text-2xl flex-shrink-0">
@@ -98,8 +98,8 @@ export default function Education() {
         </motion.div>
 
         {/* Timeline */}
-        <div className="relative">
-          <div className="absolute left-5 md:left-1/2 top-0 bottom-0 w-1 bg-cyan-500/20 -translate-x-1/2 rounded-full"></div>
+        <div className="relative pb-6 md:pb-10">
+          <div className="absolute left-5 md:left-1/2 top-0 bottom-8 w-1 bg-cyan-500/20 -translate-x-1/2 rounded-full"></div>
 
           {education.map((item, index) => (
             <motion.div
@@ -111,11 +111,10 @@ export default function Education() {
                 duration: 0.6,
                 delay: index * 0.15,
               }}
-              className={`relative mb-12 flex ${
-                index % 2 === 0
-                  ? "md:justify-start"
-                  : "md:justify-end"
-              }`}
+              className={`relative flex ${index === education.length - 1 ? "mb-0" : "mb-12 md:mb-16"} ${index % 2 === 0
+                ? "md:justify-start"
+                : "md:justify-end"
+                }`}
             >
               {/* Timeline Dot */}
               <div className="absolute left-5 md:left-1/2 top-8 h-4 w-4 rounded-full bg-cyan-400 border-4 border-[#060d1a] -translate-x-1/2 z-20 shadow-[0_0_12px_rgba(56,189,248,0.8)]"></div>
@@ -159,4 +158,4 @@ export default function Education() {
     </section>
   );
 }
-
+

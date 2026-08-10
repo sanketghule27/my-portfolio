@@ -18,6 +18,10 @@ body {
   overflow-x: hidden;
 }
 
+section {
+  scroll-margin-top: 4.5rem;
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }

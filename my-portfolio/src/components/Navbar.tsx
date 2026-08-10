@@ -55,7 +55,7 @@ export default function Navbar() {
         {/* Desktop Action Buttons */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="/resume.pdf"
+            href="/Sanket_Ghule_Resume.pdf"
             download
             className="px-4 py-2 rounded-xl border border-slate-700 bg-slate-900 text-xs font-semibold text-slate-300 hover:border-cyan-400 hover:text-white transition duration-300"
           >
@@ -102,7 +102,7 @@ export default function Navbar() {
             ))}
             <div className="pt-2 flex flex-col gap-3">
               <a
-                href="/resume.pdf"
+                href="/Sanket_Ghule_Resume.pdf"
                 download
                 className="px-6 py-2.5 rounded-xl border border-slate-700 bg-slate-900 text-center text-sm font-semibold text-slate-200 hover:border-cyan-400 hover:text-white transition duration-300"
               >

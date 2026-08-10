@@ -31,8 +31,8 @@ const contactItems = [
   },
   {
     title: "LINKEDIN",
-    value: "linkedin.com/in/sanket-ghule",
-    href: "https://linkedin.com/in/sanket-ghule",
+    value: "linkedin.com/in/sanket-ghule-6437a8291",
+    href: "https://linkedin.com/in/sanket-ghule-6437a8291",
     icon: <FaLinkedinIn />,
   },
 ];
@@ -41,7 +41,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-[#060d1a] py-20 md:py-28 px-6 md:px-12"
+      className="relative overflow-hidden bg-[#060d1a] pt-28 pb-24 md:pt-36 md:pb-32 px-6 md:px-12"
     >
       {/* Background Glow */}
       <div className="absolute inset-0 pointer-events-none">
@@ -49,7 +49,7 @@ export default function Contact() {
         <div className="absolute bottom-0 right-0 h-96 w-96 rounded-full bg-blue-500/10 blur-[150px]" />
       </div>
 
-      <div className="container-max relative z-10 flex flex-col gap-10 md:gap-14">
+      <div className="container-max relative z-10 flex flex-col gap-12 md:gap-16">
 
         {/* Heading */}
         <motion.div
@@ -64,18 +64,18 @@ export default function Contact() {
           </p>
 
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">
-            Let's{" "}
+            Happy to{" "}
             <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-sky-300 bg-clip-text text-transparent">
-              Connect
+              Connect!
             </span>
           </h2>
 
           <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-cyan-500 to-sky-500" />
 
           <p className="mt-6 max-w-3xl mx-auto text-gray-300 leading-relaxed text-base md:text-lg">
-            I'm a Full Stack .NET Developer with hands-on experience building over <span className="text-cyan-300 font-semibold">30+ production REST APIs</span> and enterprise web modules using ASP.NET Core, React.js, Angular, SQL Server, and IIS.
+            I'm a Full Stack .NET Developer with hands-on experience building over <span className="text-cyan-300 font-semibold">35+ production RESTful APIs</span> and enterprise web applications using ASP.NET Core Web API, EF Core, React.js, Angular, SQL Server, and Docker.
             <br className="hidden md:inline" />
-            Let's discuss how I can add immediate value to your engineering team.
+            Whether you have a new opportunity, project, or technical discussion, I'm always happy to connect!
           </p>
         </motion.div>
 
@@ -85,7 +85,7 @@ export default function Contact() {
             <motion.a
               key={index}
               href={item.href}
-              target={item.title === "LINKEDIN" ? "_blank" : ""}
+              target={item.title === "LINKEDIN" ? "_blank" : "_self"}
               rel="noreferrer"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -122,19 +122,19 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-slate-900 via-[#071428] to-slate-900 px-8 py-7 backdrop-blur-xl shadow-xl"
+          className="rounded-3xl border border-cyan-500/30 bg-gradient-to-r from-slate-900 via-[#071428] to-slate-900 px-8 py-8 backdrop-blur-xl shadow-xl"
         >
           <div className="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-14 text-slate-300 text-sm text-center md:text-left">
             <div className="flex items-center gap-3">
               <FaGlobe className="text-cyan-400 text-lg flex-shrink-0" />
-              <span>Open to: <strong className="text-white font-semibold">On-site, Hybrid, Remote</strong></span>
+              <span>Work Availability: <strong className="text-white font-semibold">On-site, Hybrid, Remote</strong></span>
             </div>
 
             <div className="hidden md:block h-6 w-px bg-slate-800" />
 
             <div className="flex items-center gap-3">
               <FaServer className="text-cyan-400 text-lg flex-shrink-0" />
-              <span>Deliverables: <strong className="text-cyan-300 font-semibold">30+ REST APIs & Enterprise Modules</strong></span>
+              <span>Track Record: <strong className="text-cyan-300 font-semibold">35+ RESTful APIs & Clean Architecture</strong></span>
             </div>
           </div>
         </motion.div>
@@ -145,18 +145,18 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-6"
+          className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-4"
         >
           <a
             href="mailto:sanketghule27@gmail.com"
             className="w-full sm:w-auto text-center group inline-flex items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-blue-600 via-cyan-500 to-sky-500 px-10 py-4 font-bold text-white shadow-lg shadow-cyan-500/20 transition-all duration-300 hover:shadow-cyan-500/40 hover:scale-[1.02]"
           >
             <FaEnvelope className="text-base transition-transform duration-300 group-hover:scale-110" />
-            Hire Me
+            Say Hello / Hire Me
           </a>
 
           <a
-            href="/resume.pdf"
+            href="/Sanket_Ghule_Resume.pdf"
             download
             className="w-full sm:w-auto text-center group inline-flex items-center justify-center gap-3 rounded-xl border border-slate-700 bg-slate-900/90 px-10 py-4 font-bold text-slate-200 backdrop-blur-xl transition-all duration-300 hover:border-cyan-400 hover:text-white hover:scale-[1.02]"
           >
@@ -169,6 +169,7 @@ export default function Contact() {
     </section>
   );
 }
+
 
 
 
