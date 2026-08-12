@@ -41,7 +41,7 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-[#060d1a] pt-28 pb-24 md:pt-36 md:pb-32 px-6 md:px-12"
+      className="relative section-padding overflow-hidden bg-[#060d1a]"
     >
       {/* Background Glow */}
       <div className="absolute inset-0 pointer-events-none">

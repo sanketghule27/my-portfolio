@@ -41,7 +41,7 @@ export default function Education() {
   return (
     <section
       id="education"
-      className="relative overflow-hidden bg-[#060d1a] pt-24 pb-32 md:pt-32 md:pb-44 px-6 md:px-12"
+      className="relative section-padding overflow-hidden bg-[#060d1a]"
     >
       {/* Background */}
       <div className="absolute inset-0 pointer-events-none">
@@ -91,8 +91,8 @@ export default function Education() {
             </div>
             <div>
               <p className="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Academic Achievement</p>
-              <h4 className="text-lg text-white font-bold">Final Year Topper (MCA 2025)</h4>
-              <p className="text-gray-300 text-sm mt-0.5">Secured top position in final year examinations — CGPA 7.49</p>
+              <h4 className="text-lg text-white font-bold">Final Year Project Topper (MCA 2025)</h4>
+              <p className="text-gray-300 text-sm mt-0.5">Secured top position in final year examinations with project "SG Agro System" — CGPA 7.49</p>
             </div>
           </div>
         </motion.div>
