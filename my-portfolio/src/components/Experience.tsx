@@ -15,12 +15,12 @@ export default function Experience() {
       position: "Full Stack .NET Developer",
       period: "08/2024 - Present",
       location: "Pune, India",
-      summary: "Spearheaded the development of 35+ production RESTful APIs and scalable enterprise web applications across SLNG and ALCBT platforms.",
+      summary: "Developed production RESTful APIs and scalable enterprise web applications across SLNG and ALCBT platforms.",
       description: [
-        "Developed and maintained 35+ RESTful APIs using ASP.NET Core Web API and Entity Framework Core, powering core business modules across 2+ production applications (SLNG, ALCBT).",
-        "Built enterprise web applications end-to-end using React.js and Angular, integrating frontend UI with backend APIs to ship production-ready features.",
+        "Developed and maintained RESTful APIs using ASP.NET Core Web API, C#, Dapper, and SQL Server Stored Procedures for core business modules across 2+ production applications (SLNG, ALCBT).",
+        "Built enterprise web applications end-to-end using React.js, integrating frontend UI with backend APIs to ship production-ready features.",
         "Designed and developed reusable UI component libraries, reducing new-screen development time and improving frontend consistency across projects.",
-        "Implemented business logic following Clean Architecture principles, delivering maintainable, testable, and scalable backend services.",
+        "Implemented business logic following clean architecture principles, delivering maintainable, testable, and scalable backend services.",
         "Designed relational database schemas and authored complex SQL Server stored procedures, functions, and views to support core business operations.",
         "Optimized SQL queries and indexing strategies, improving report generation and page-load performance on high-traffic modules.",
         "Built automated email reminder jobs using Quartz.NET, with configurable business rules and audit-trail logging via Serilog.",
@@ -29,12 +29,12 @@ export default function Experience() {
         "Performed unit testing after each module completion to ensure functional accuracy and code quality."
       ],
       technologies: [
-        "35+ REST APIs",
+        "REST APIs",
         "ASP.NET Core Web API",
         "Entity Framework Core",
+        "Dapper",
         "C# / LINQ",
         "React.js",
-        "Angular",
         "TypeScript",
         "SQL Server",
         "MySQL",
@@ -79,7 +79,7 @@ export default function Experience() {
           <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto mt-4 rounded-full"></div>
 
           <p className="mt-6 text-gray-300 max-w-3xl mx-auto text-base md:text-lg leading-relaxed">
-            Full Stack .NET Developer with a track record of implementing over <span className="text-cyan-400 font-semibold">35+ REST APIs</span> and enterprise web modules across React, Angular, and ASP.NET Core environments.
+            Full Stack .NET Developer with a track record of delivering <span className="text-cyan-400 font-semibold">production REST APIs</span> and enterprise web modules across React and ASP.NET Core environments.
           </p>
         </motion.div>
 
@@ -97,7 +97,7 @@ export default function Experience() {
             </div>
             <div>
               <h4 className="text-xl font-bold text-white">
-                35+ Production REST APIs Successfully Implemented
+                Production REST APIs for 2 Enterprise Platforms
               </h4>
               <p className="text-sm text-gray-300 mt-1">
                 Built backend services, Quartz.NET jobs, stored procedures & IIS deployment workflows.

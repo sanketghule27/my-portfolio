@@ -8,26 +8,30 @@ const skillCategories = [
     dot: "bg-cyan-400",
     text: "text-cyan-400",
     skills: [
-      "ASP.NET Core (35+ APIs)",
+      "ASP.NET Core Web API",
       "ASP.NET Web API",
+      ".NET 10",
       "C#",
       "Entity Framework Core",
+      "Dapper",
       "LINQ",
       "RESTful API Design",
       "Clean Architecture",
       "Quartz.NET Job Automation",
       "Serilog Audit Trails",
       "AES Field Encryption",
+      "JWT Auth & Refresh Tokens",
+      "xUnit Testing",
     ],
   },
   {
-    title: "Frontend UI",
+    title: "Frontend & Mobile",
     color: "border-blue-500/30",
     dot: "bg-blue-400",
     text: "text-blue-400",
     skills: [
       "React.js",
-      "Angular",
+      "React Native / Expo",
       "TypeScript",
       "JavaScript",
       "HTML5 / CSS3",
@@ -44,11 +48,14 @@ const skillCategories = [
     skills: [
       "SQL Server (T-SQL)",
       "MySQL",
+      "PostgreSQL",
+      "SQLite (Offline Sync)",
       "Database Schema Design",
       "Stored Procedures",
       "Functions & Views",
       "Query Optimization",
       "Indexing Strategies",
+      "Normalization",
     ],
   },
   {
@@ -58,13 +65,14 @@ const skillCategories = [
     text: "text-sky-400",
     skills: [
       "Docker (Containerizing)",
-      "Kubernetes (Fundamentals)",
-      "CI/CD (Azure DevOps / GitHub)",
+      "CI/CD (Azure DevOps / GitHub Actions)",
+      "Azure Container Apps & Static Web Apps",
       "IIS Web Server Hosting",
       "Git Branching & PR Reviews",
       "Visual Studio & VS Code",
       "SSMS, Postman, Swagger",
       "Mantis",
+      "Agile / Scrum",
     ],
   },
 ];
@@ -141,7 +149,7 @@ export default function Skills() {
                   {category.skills.map((skill) => (
                     <span
                       key={skill}
-                      className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${skill.includes("35+ APIs")
+                      className={`rounded-xl border px-3 py-1.5 text-xs font-medium transition ${skill === "ASP.NET Core Web API"
                         ? "bg-cyan-500/20 border-cyan-400 text-cyan-300 font-semibold"
                         : "border-slate-800 bg-slate-950/80 text-slate-300 hover:border-cyan-400 hover:text-white"
                         }`}
@@ -175,7 +183,7 @@ export default function Skills() {
                 Proven Backend & REST API Engineering
               </h3>
               <p className="text-slate-300 text-sm md:text-base leading-relaxed max-w-3xl">
-                Hands-on experience delivering <strong className="text-cyan-300">35+ production RESTful APIs</strong> using ASP.NET Core Web API & EF Core, integrated with React.js and Angular frontends. Proficient in Clean Architecture, Quartz.NET, AES encryption, SQL indexing, and Docker containerization.
+                Hands-on experience delivering <strong className="text-cyan-300">production RESTful APIs</strong> using ASP.NET Core Web API & EF Core, integrated with React.js frontends. Proficient in Clean Architecture, Dapper, Quartz.NET, AES encryption and SQL indexing, with hands-on Docker and CI/CD experience.
               </p>
             </div>
           </div>

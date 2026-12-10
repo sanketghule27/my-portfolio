@@ -73,7 +73,7 @@ export default function Contact() {
           <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-cyan-500 to-sky-500" />
 
           <p className="mt-6 max-w-3xl mx-auto text-gray-300 leading-relaxed text-base md:text-lg">
-            I'm a Full Stack .NET Developer with hands-on experience building over <span className="text-cyan-300 font-semibold">35+ production RESTful APIs</span> and enterprise web applications using ASP.NET Core Web API, EF Core, React.js, Angular, SQL Server, and Docker.
+            I'm a Full Stack .NET Developer with hands-on experience building <span className="text-cyan-300 font-semibold">production RESTful APIs</span>, enterprise web applications and my own SaaS product using ASP.NET Core Web API, EF Core, React.js, SQL Server, and Docker.
             <br className="hidden md:inline" />
             Whether you have a new opportunity, project, or technical discussion, I'm always happy to connect!
           </p>
@@ -134,7 +134,7 @@ export default function Contact() {
 
             <div className="flex items-center gap-3">
               <FaServer className="text-cyan-400 text-lg flex-shrink-0" />
-              <span>Track Record: <strong className="text-cyan-300 font-semibold">35+ RESTful APIs & Clean Architecture</strong></span>
+              <span>Track Record: <strong className="text-cyan-300 font-semibold">Enterprise APIs, Clean Architecture & SaaS</strong></span>
             </div>
           </div>
         </motion.div>

@@ -6,7 +6,6 @@ import {
   FaEnvelope,
   FaDownload,
   FaArrowRight,
-  FaCode,
   FaServer,
 } from "react-icons/fa";
 
@@ -40,7 +39,7 @@ export default function Hero() {
           >
             <FaServer className="text-cyan-400 text-sm animate-pulse" />
             <span className="text-xs md:text-sm font-medium text-cyan-300">
-              Full Stack Developer • 35+ RESTful APIs Implemented
+              Full Stack .NET Developer
             </span>
           </motion.div>
 
@@ -61,11 +60,9 @@ export default function Hero() {
               sequence={[
                 "Full Stack .NET Developer",
                 2000,
-                "35+ RESTful APIs Developer",
-                2000,
                 "ASP.NET Core Web API Expert",
                 2000,
-                "React.js & Angular Specialist",
+                "React.js & TypeScript Specialist",
                 2000,
                 "SQL Server & Stored Procedures",
                 2000,
@@ -78,20 +75,20 @@ export default function Hero() {
 
           <p className="mt-6 text-gray-300 text-base md:text-lg leading-relaxed max-w-xl">
             Full Stack .NET Developer with <b className="text-cyan-300">2+ years of professional experience</b>.
-            Successfully built & maintained <b className="text-white bg-cyan-500/20 px-2 py-0.5 rounded border border-cyan-500/30">35+ production RESTful APIs</b> and enterprise applications using
-            <span className="text-white font-medium"> ASP.NET Core Web API, Entity Framework Core, React.js, Angular, SQL Server</span>, and IIS deployment.
+            I build and maintain <b className="text-white bg-cyan-500/20 px-2 py-0.5 rounded border border-cyan-500/30">production RESTful APIs</b> and enterprise applications using
+            <span className="text-white font-medium"> ASP.NET Core Web API, Entity Framework Core, React.js, SQL Server</span>, and IIS deployment, and I created Jijau, an offline-first dairy farm SaaS.
           </p>
 
           {/* Tech Stack Tags */}
           <div className="flex flex-wrap gap-2.5 mt-8">
             {[
-              "35+ REST APIs",
+              "REST APIs",
               "ASP.NET Core",
               "React.js",
-              "Angular",
               "C#",
               "TypeScript",
               "SQL Server",
+              "React Native",
               "Docker",
               "IIS Deployment",
             ].map((item) => (
@@ -178,56 +175,6 @@ export default function Hero() {
               className="w-[300px] md:w-[360px] h-[360px] md:h-[420px] object-cover rounded-2xl border border-slate-700/80 shadow-2xl"
             />
           </div>
-
-          {/* Floating Metric Card 1 (Top Left) */}
-          <motion.div
-            animate={{
-              y: [0, -8, 0],
-            }}
-            transition={{
-              repeat: Infinity,
-              duration: 3.5,
-              ease: "easeInOut",
-            }}
-            className="absolute top-4 -left-2 md:-left-6 bg-slate-900/95 border border-cyan-500/30 rounded-2xl px-5 py-3.5 shadow-xl backdrop-blur-xl flex items-center gap-3"
-          >
-            <div className="w-10 h-10 rounded-xl bg-cyan-500/20 flex items-center justify-center text-cyan-400">
-              <FaCode className="text-lg" />
-            </div>
-            <div>
-              <h3 className="text-2xl font-extrabold text-cyan-400 leading-tight">
-                35+
-              </h3>
-              <p className="text-gray-300 text-xs font-medium">
-                REST APIs Built
-              </p>
-            </div>
-          </motion.div>
-
-          {/* Floating Metric Card 2 (Bottom Right) */}
-          <motion.div
-            animate={{
-              y: [0, 8, 0],
-            }}
-            transition={{
-              repeat: Infinity,
-              duration: 4,
-              ease: "easeInOut",
-            }}
-            className="absolute bottom-6 -right-2 md:-right-6 bg-slate-900/95 border border-blue-500/30 rounded-2xl px-5 py-3.5 shadow-xl backdrop-blur-xl flex items-center gap-3"
-          >
-            <div className="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center text-blue-400">
-              <FaServer className="text-lg" />
-            </div>
-            <div>
-              <h3 className="text-2xl font-extrabold text-blue-400 leading-tight">
-                10+
-              </h3>
-              <p className="text-gray-300 text-xs font-medium">
-                Enterprise Modules
-              </p>
-            </div>
-          </motion.div>
 
           {/* Floating Metric Card 3 (Bottom Left) */}
           <motion.div
