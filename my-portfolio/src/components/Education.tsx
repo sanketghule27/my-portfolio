@@ -92,7 +92,7 @@ export default function Education() {
             <div>
               <p className="text-xs uppercase tracking-wider text-cyan-400 font-semibold">Academic Achievement</p>
               <h4 className="text-lg text-white font-bold">Final Year Project Topper (MCA 2025)</h4>
-              <p className="text-gray-300 text-sm mt-0.5">Secured top position in final year examinations with project "SG Agro System" — CGPA 7.49</p>
+              <p className="text-gray-300 text-sm mt-0.5">Secured top position in final year examinations with project "SG Agro System"</p>
             </div>
           </div>
         </motion.div>
